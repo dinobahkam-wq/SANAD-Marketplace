@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sanad-personal": {
+      "url": "https://nfydfcrxwzwoyvhiolfy.supabase.co/functions/v1/sanad-personal-mcp"
+    }
+  }
+}
