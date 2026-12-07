@@ -1,0 +1,17 @@
+{
+  "name": "sanad-personal",
+  "version": "0.1.0",
+  "description": "SANAD Personal — اختبار التوزيع والتعريف بخدمة العلاقات التجارية؛ الخادم التشغيلي غير مفعّل بعد.",
+  "author": {
+    "name": "MOHAMMED BA HAKAM"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SANAD Personal",
+    "shortDescription": "علاقات العملاء التجارية",
+    "longDescription": "نسخة تجريبية لاختبار التوزيع. لا توفر وصولاً تشغيلياً للبيانات حالياً.",
+    "developerName": "MOHAMMED BA HAKAM",
+    "category": "Productivity",
+    "defaultPrompt": "تحقق من حالة SANAD Personal."
+  }
+}
