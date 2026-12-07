@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sanad-personal": {
+      "type": "streamable-http",
+      "url": "https://nfydfcrxwzwoyvhiolfy.supabase.co/functions/v1/sanad-personal-mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "openid"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
