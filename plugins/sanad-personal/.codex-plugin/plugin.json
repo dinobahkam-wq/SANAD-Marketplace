@@ -1,7 +1,7 @@
 {
   "name": "sanad-personal",
-  "version": "0.1.0",
-  "description": "SANAD Personal — اختبار التوزيع والتعريف بخدمة العلاقات التجارية؛ الخادم التشغيلي غير مفعّل بعد.",
+  "version": "0.2.0",
+  "description": "SANAD Personal — اختبار اتصال MCP السحابي واكتشاف OAuth. العمليات التجارية غير مفعلة.",
   "author": {
     "name": "MOHAMMED BA HAKAM"
   },
@@ -9,9 +9,10 @@
   "interface": {
     "displayName": "SANAD Personal",
     "shortDescription": "علاقات العملاء التجارية",
-    "longDescription": "نسخة تجريبية لاختبار التوزيع. لا توفر وصولاً تشغيلياً للبيانات حالياً.",
+    "longDescription": "نسخة اختبار اتصال سحابي. لا تُعتبر المصادقة أو العمليات التجارية ناجحة قبل تحقق فعلي من الخادم.",
     "developerName": "MOHAMMED BA HAKAM",
     "category": "Productivity",
-    "defaultPrompt": "تحقق من حالة SANAD Personal."
-  }
+    "defaultPrompt": "تحقق من حالة اتصال SANAD Personal باستخدام الأدوات المتاحة فعلياً."
+  },
+  "mcpServers": "./.mcp.json"
 }
